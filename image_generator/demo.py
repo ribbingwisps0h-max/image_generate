@@ -19,7 +19,7 @@ from plugins.pattern_plugin import PatternPlugin
 
 def create_demo_images():
     """Создать демо-изображения"""
-    print("🎨 Создание демо-изображений...")
+    print("🎨 Создание демо-изображений....")
 
     engine = ImageEngine()
 
