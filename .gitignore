@@ -1,0 +1,5 @@
+.ruff_cache
+.venv
+.DS_Store
+/image_generator/venv
+__pycache__
